@@ -1,0 +1,1 @@
+No caso da migração vir de outras variações do Grimório✨ (`grimorio-ui-[version].b2wads.tgz` ou `grimorio-ui-[version].sieve.tgz`), será necessário seguir o [guia de personalização](./docs-src/advanced-css.md), usando as [variáveis legado](./docs-src/legacy-variables.md) relativas a cada variante.
