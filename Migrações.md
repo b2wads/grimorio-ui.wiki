@@ -1,1 +1,1 @@
-[6.X para 8.X](_6.X para 8.X)
+[6.X para 8.X](_6.X-para-8.X)
